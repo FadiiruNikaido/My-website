@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fadiiru_website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>FADIIRU</h2>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section>
+        <h1>Welcome To Fadiiru Website Domain!</h1>
+        <button onclick="sapaPengunjung()">Klik Saya!</button>
+    </section>
+
+    <div id="pesan" class="popup">
+        <h2>Halo! 👋</h2>
+        <p>ngebuka website nya terpaksa ngga nih? hehe... makasih!</p>
+        <button onclick="tutupPesan()">Tutup</button>
+    </div>
+
+    <script>
+        function sapaPengunjung() {
+            document.getElementById("pesan").style.display = "block";
+        }
+
+        function tutupPesan() {
+            document.getElementById("pesan").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
+
+
